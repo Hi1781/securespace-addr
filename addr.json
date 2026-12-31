@@ -1,0 +1,12 @@
+{
+  "updated": "2026-12-31T17:40:33+08:00",
+  "schema": 1,
+  "note": "客户端每 30 秒拉一次；按 endpoints 顺序试连，第一个 /api/auth/health 返回 ok 的即为当前入口",
+  "endpoints": [
+    {
+      "url": "http://192.168.1.2:3000",
+      "label": "板子·局域网",
+      "scope": "lan"
+    }
+  ]
+}
