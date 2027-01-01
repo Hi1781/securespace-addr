@@ -1,0 +1,16 @@
+{
+  "latest": "3.0.0",
+  "released": "2027-01-01",
+  "notes": "夜间主题、会中设置弹窗、历史记录删除",
+  "page": "https://gitee.com/yanyuyinfeng/securespace-addr",
+  "files": {
+    "win": "https://aka.doubaocdn.com/s/Srgr7ZGMQ3",
+    "winportable": "https://aka.doubaocdn.com/s/7SWAeBSK8o",
+    "dmg": "https://aka.doubaocdn.com/s/EiaJoAzmat",
+    "apk": "https://aka.doubaocdn.com/s/RQDIRN0qGZ",
+    "deb": "https://aka.doubaocdn.com/s/apO0Ecebn4",
+    "web": "https://aka.doubaocdn.com/s/CF4BYWJmky",
+    "server": "https://aka.doubaocdn.com/s/dEfTnAE4Nr",
+    "serverArm": "https://aka.doubaocdn.com/s/EvGUBmrN0Q"
+  }
+}
